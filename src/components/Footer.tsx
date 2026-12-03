@@ -48,12 +48,21 @@ export default function Footer() {
       <footer className="site-footer">
         <div className="container">
           <div className="footer-grid">
-            <div className="footer-brand">
-              <Image src="/brand/bangladesh-wood-expo-11th-display.png" alt="Best CNC Presents Bangladesh Wood and Metal Industries Expo, 11th Edition" width={900} height={726} sizes="150px" />
-              <p>Bangladesh’s international B2B exhibition for woodworking machinery, furniture production, timber, laminates, interiors, tools and hardware.</p>
-            
-            </div>
+         <div className="footer-brand">
+                                                                                                                            <Image
+    src="/brand/11th-bangladesh-wood-logo.png"
+    alt="Best CNC Presents Bangladesh Wood and Metal Industries Expo, 11th Edition"
+    width={900}
+    height={726}
+    sizes="220px"
+    className="footer-brand__logo"
+  />
 
+  <p>
+    Bangladesh’s international B2B exhibition for woodworking machinery,
+    furniture production, timber, laminates, interiors, tools and hardware.
+  </p>
+</div>
             {cols.map((c) => (
               <div className="footer-col" key={c.h}>
                 <h3>{c.h}</h3>

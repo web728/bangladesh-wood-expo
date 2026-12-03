@@ -220,3 +220,35 @@ a.card--dark-link:hover { border-color: var(--line-dark-strong); }
 @media (max-width: 900px) { .contact-cards { grid-template-columns: 1fr; } }
 
 .brochure-cover { border-radius: 12px; overflow: hidden; box-shadow: 0 40px 70px -40px rgba(26, 17, 13, .6); transform: rotate(-2deg); max-width: 320px; }
+
+
+.footer-brand__logo {
+  display: block;
+  width: 280px;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 480px) {
+  .footer-brand__logo {
+    width: 230px;
+  }
+}
+
+
+.footer-brand__logo {
+  display: block;
+  width: 280px;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 480px) {
+  .footer-brand__logo {
+    width: 230px;
+  }
+}
