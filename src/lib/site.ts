@@ -216,7 +216,7 @@ export const nav: NavItem[] = [
       {
         label: 'Organisers',
         href: '/about-organizers',
-        desc: 'Futurex and ASK Trade & Exhibitions',
+        desc: 'Futurex and ASK Trade & Exhibitions Pvt. Ltd.',
       },
       {
         label: 'Past Editions',

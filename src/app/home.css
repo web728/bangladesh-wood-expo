@@ -260,3 +260,64 @@
   .hero__headline { font-size: clamp(41px, 5.3vw, 52px); }
   .about__grid { grid-template-columns: 145px minmax(0, 1fr); }
 }
+
+
+
+
+.cd__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.cd__timer {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cd__unit {
+  min-width: 85px;
+  padding: 20px 12px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+}
+
+.cd__number {
+  display: block;
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  color: #d49a6a;
+}
+
+.cd__label {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+@media (max-width: 576px) {
+  .cd__timer {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .cd__unit {
+    min-width: 0;
+    padding: 16px 5px;
+  }
+
+  .cd__label {
+    font-size: 9px;
+    letter-spacing: 0.5px;
+  }
+}

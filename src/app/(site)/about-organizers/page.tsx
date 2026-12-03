@@ -9,8 +9,8 @@ import heroImg from '@/assets/bangladesh-2026/inauguration.webp';
 import teamImg from '@/assets/bangladesh-2026/seminar.webp';
 
 export const metadata = pageMeta({
-  title: 'Organisers | Futurex Trade Fair & Events and ASK Trade & Exhibitions',
-  description: 'Bangladesh Wood International Expo is jointly organised by Futurex Trade Fair and Events in New Delhi and ASK Trade & Exhibitions in Dhaka.',
+  title: 'Organisers | Futurex Trade Fair & Events and ASK Trade & Exhibitions Pvt. Ltd.',
+  description: 'Bangladesh Wood International Expo is jointly organised by Futurex Trade Fair and Events Pvt. Ltd. in New Delhi and ASK Trade & Exhibitions Pvt. Ltd. in Dhaka.',
   path: '/about-organizers',
 });
 
@@ -19,24 +19,58 @@ export default function Organisers() {
   return (
     <>
       <JsonLd data={graph(breadcrumbNode(crumbs), ...organizationNodes())} />
-      <PageHero seed={22} eyebrow="Jointly organised by" title={<>International reach, <em>local industry depth.</em></>} lead="Futurex and ASK bring exhibition expertise from New Delhi and Dhaka." crumbs={crumbs} image={heroImg} />
+      <PageHero seed={22} eyebrow="Jointly organised by" title={<>International reach, <em>local industry depth.</em></>} lead="" crumbs={crumbs} image={heroImg} />
 
-      <section className="section">
-        <div className="container org-grid">
-          {organisers.map((o, i) => (
-            <article className="org" key={o.id} data-reveal style={{ ['--d' as string]: `${i * 0.08}s` }}>
-              <div className="org__logo">
-                {o.logo ? <Image src={o.logo} alt={o.name} width={220} height={60} sizes="220px" /> : <strong>{o.name}</strong>}
-              </div>
-              <p className="card__kicker">{o.since ? `Established ${o.since} · ` : ''}{o.city}</p>
-              <h2 className="h-md">{o.name}</h2>
-              <p>{o.blurb}</p>
-              <p className="org__tag">{o.tagline}</p>
-              {o.url && <a className="link-arrow" href={o.url} target="_blank" rel="noopener">Visit website<Icon name="arrow-up-right" /></a>}
-            </article>
-          ))}
+     <section className="section">
+  <div className="container org-grid">
+    {organisers.map((o, i) => (
+      <article
+        className="org"
+        key={o.id}
+        data-reveal
+        style={{ ['--d' as string]: `${i * 0.08}s` }}
+      >
+        <div className="org__logo">
+          {o.logo ? (
+          <Image
+  src={o.logo}
+  alt={o.name}
+  width={220}
+  height={60}
+  sizes="220px"
+  className={`org__logo-image ${i === 1 ? 'org__logo-image--second' : ''}`}
+/>
+          ) : (
+            <strong>{o.name}</strong>
+          )}
         </div>
-      </section>
+
+        <p className="card__kicker">
+          {o.since ? `Established ${o.since} · ` : ''}
+          {o.city}
+        </p>
+
+        <h2 className="h-md">{o.name}</h2>
+
+        <p>{o.blurb}</p>
+
+        <p className="org__tag">{o.tagline}</p>
+
+        {o.url && (
+          <a
+            className="link-arrow"
+            href={o.url}
+            target="_blank"
+            rel="noopener"
+          >
+            Visit website
+            <Icon name="arrow-up-right" />
+          </a>
+        )}
+      </article>
+    ))}
+  </div>
+</section>
 
       <section className="section section--cream">
         <div className="container split">

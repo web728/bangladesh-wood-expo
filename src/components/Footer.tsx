@@ -51,10 +51,7 @@ export default function Footer() {
             <div className="footer-brand">
               <Image src="/brand/bangladesh-wood-expo-11th-display.png" alt="Best CNC Presents Bangladesh Wood and Metal Industries Expo, 11th Edition" width={900} height={726} sizes="150px" />
               <p>Bangladesh’s international B2B exhibition for woodworking machinery, furniture production, timber, laminates, interiors, tools and hardware.</p>
-              <p className="small footer-brand__when">{event.datesLabel} · {event.venue.full}</p>
-              <div className="footer-orgs" aria-label="Organised by">
-                {organisers.map((o) => <span key={o.id}>{o.logo ? <Image src={o.logo} alt={o.name} width={180} height={64} sizes="180px" /> : <strong>{o.short}</strong>}</span>)}
-              </div>
+            
             </div>
 
             {cols.map((c) => (
@@ -87,7 +84,7 @@ export default function Footer() {
           </div>
 
           <div className="footer-bottom">
-            <span>© {year} Bangladesh Wood International Expo. Organised by Futurex Trade Fair and Events and ASK Trade & Exhibitions.</span>
+            <span>© {year} Bangladesh Wood International Expo. Organised by Futurex Trade Fair and Events Pvt. Ltd. and  Pvt. Ltd..</span>
             <nav aria-label="Legal">
               <Link href="/privacy-policy">Privacy policy</Link>
               <button type="button" data-cookie-settings>Cookie settings</button>

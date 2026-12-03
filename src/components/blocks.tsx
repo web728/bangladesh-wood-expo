@@ -146,23 +146,59 @@ export function LogoTiles({ items, cols = 5, large = false }: { items: Logo[]; c
   );
 }
 
+
 export function PartnerWall() {
   return (
     <div className="partner-wall">
+
+      {/* Organisers & Title Sponsor */}
       <div className="partner-wall__top">
-        <div className="partner-group" data-reveal>
+
+        <div
+          className="partner-group partner-group--organisers"
+          data-reveal
+        >
           <h3>Organised by</h3>
-          <LogoTiles items={organisers.map((o) => ({ name: o.name, logo: o.logo }))} cols={2} large />
+
+          <LogoTiles
+            items={organisers.map((o) => ({
+              name: o.name,
+              logo: o.logo,
+            }))}
+            cols={2}
+            large
+          />
         </div>
-        <div className="partner-group" data-reveal>
-          <h3>Title sponsor</h3>
-          <LogoTiles items={partners.titleSponsor} cols={1} large />
+
+        <div
+          className="partner-group partner-group--sponsor"
+          data-reveal
+        >
+          <h3>Title partner</h3>
+
+          <LogoTiles
+            items={partners.titleSponsor}
+            cols={1}
+            large
+          />
         </div>
+
       </div>
-      <div className="partner-group" data-reveal><h3>Media partners</h3><LogoTiles items={partners.media} /></div>
+
+      {/* Media Partners */}
+      <div
+        className="partner-group partner-group--media"
+        data-reveal
+      >
+        <h3>Media partners</h3>
+
+        <LogoTiles items={partners.media} />
+      </div>
+
     </div>
   );
 }
+
 
 const participantLogos = Array.from({ length: 115 }, (_, index) =>
   `/participants/p${String(index + 1).padStart(3, '0')}.webp`

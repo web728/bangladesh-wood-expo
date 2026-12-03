@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: { default: 'Bangladesh Wood International Expo', template: '%s | Bangladesh Wood Expo' },
   description: 'Bangladesh’s international B2B exhibition for woodworking machinery, furniture production technology, timber, laminates, interiors, tools and hardware.',
   applicationName: 'Bangladesh Wood International Expo',
-  authors: [{ name: 'Futurex Trade Fair and Events' }, { name: 'ASK Trade & Exhibitions' }],
+  authors: [{ name: 'Futurex Trade Fair and Events Pvt. Ltd.' }, { name: 'ASK Trade & Exhibitions Pvt. Ltd.' }],
   icons: {
     icon: [
       { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },

@@ -17,6 +17,6 @@ export default function ConferencePage() {
         <div className="mt-10 flex flex-wrap gap-4"><Link className="btn" href="/visitor-registration">Register for updates</Link><Link className="btn btn--ghost" href="/contact">Contact the team</Link></div>
       </div>
     </section>
-    <CtaBand countdown={false} />
+    
   </>;
 }

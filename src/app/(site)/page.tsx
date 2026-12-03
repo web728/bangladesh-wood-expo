@@ -151,7 +151,16 @@ export default async function Home() {
       </section>
 
       {/* COUNTDOWN */}
-      {event.countdownTarget ? <ExpoCountdown dates={event.datesLabel} venue={event.venue.full} /> : null}
+    
+{/* COUNTDOWN */}
+{event.countdownTarget ? (
+  <ExpoCountdown
+    dates={event.datesLabel}
+    venue={event.venue.full}
+    countdownTarget={event.countdownTarget}
+  />
+) : null}
+
 
       {/* TWO WAYS IN */}
       <section className="section paths" aria-labelledby="paths-title">
